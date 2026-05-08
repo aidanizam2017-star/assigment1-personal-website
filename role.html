@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Role</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="role.html">Role</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+<div class="tab-buttons">
+        <button onclick="openTab('tab1')">Contribution</button>
+        <button onclick="openTab('tab2')">Challenge</button>
+        <button onclick="openTab('tab3')">Experience</button>
+    </div>
+	
+	
+	<div class="container">
+    <h1>Role & Service</h1>
+
+    <p>
+       Mohd Aidil Shazreen provides trishaw transportation services to local residents
+	   as well as tourists from both within the country and abroad.
+
+    </p>
+
+    <p><b>Daily tasks:</b> Running a business and transporting passengers</p>
+	<p><b>Customers:</b> Local residents and tourists</p>
+	<p><b>Route:</b> Area of Kuala Perlis</p>
+	<p><b>Travel duration:</b> 35 minutes</p>
+	<p><b>Fare:</b> RM35 per trip</p>
+	
+<div id="tab1" class="tab-content">
+		<h3> Contribution </h3>
+        <p>This trishaw service makes it easier for tourists to move around while offering a unique experience 
+		of enjoying the local atmosphere in Perlis. In addition, it also helps promote the culture and uniqueness
+		of the state to visitors from outside.</p>
+    </div>
+
+    <div id="tab2" class="tab-content">
+		<h3>Challenge</h3>
+        <p>Among the main challenges faced is increasing competition in attracting customers, 
+		as well as the difficulty of encouraging tourists to use trishaw services.</p>
+	
+		<p>This is because there are various other transportation options that are more modern and easily accessible,
+		such as e-hailing services and public transport. This situation indirectly creates competition for traditional trishaw services.</p>
+	<p>
+	Therefore, he needs to work harder in promoting the services offered and ensure that the experience provided to customers 
+	is always satisfying and worthwhile.</p>
+	
+	
+    </div>
+
+    <div id="tab3" class="tab-content">
+	<h3>Experience</h3>
+        <p>
+	He has had the opportunity to interact and take photos with tourists from overseas, including visitors from England, 
+	who came to Kuala Perlis to experience riding a trishaw. Although he faced communication challenges due to language differences,
+	he still made efforts to provide friendly and professional service to every customer.</p>
+
+	<p>
+	In addition, he has also taken tourists around the Kuala Perlis area and shared stories about interesting places
+	such as the Kuala Perlis jetty and nearby attractions that are popular among visitors. This experience not only brings satisfaction
+	to customers but also increases his confidence in communicating with different types of tourists.</p>
+
+	<p>
+	Every working day gives him new experiences, especially when meeting tourists from various countries and cultural backgrounds. 
+	This makes his career as a trishaw rider more meaningful and never boring.</p>
+    
+
+</div>
+	
+	
+	
+<script>
+function openTab(tabId) {
+
+
+    let contents = document.querySelectorAll(".tab-content");
+
+    contents.forEach(function(content) {
+        content.style.display = "none";
+    });
+
+    
+    document.getElementById(tabId).style.display = "block";
+}
+
+
+openTab('tab1');
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="role.html">Role</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="container">
+    <h1>Gallery</h1>
+
+    <img src="beca.jpg" class="gallery-img" onclick="openImage(this.src)">
+    <img src="beca2.jpg" class="gallery-img" onclick="openImage(this.src)">
+    <img src="beca3.jpg" class="gallery-img" onclick="openImage(this.src)">
+    <img src="beca4.jpg" class="gallery-img" onclick="openImage(this.src)">
+    <img src="beca5.jpg" class="gallery-img" onclick="openImage(this.src)">
+    <img src="beca6.jpg" class="gallery-img" onclick="openImage(this.src)">
+</div>
+
+
+<div id="popup" class="popup" onclick="closeImage()">
+    <img id="popup-img">
+</div>
+
+<script>
+function openImage(src) {
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popup-img").src = src;
+}
+
+function closeImage() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
